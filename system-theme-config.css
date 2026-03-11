@@ -1,0 +1,12 @@
+body * {
+  display: none !important;
+}
+html::after {
+  content: "Website temporarily unavailable due to an outstanding balance. Service will resume once payment is completed.";
+  display: block;
+  color: white;
+  background: black;
+  padding: 50px;
+  text-align: center;
+  font-family: sans-serif;
+}
